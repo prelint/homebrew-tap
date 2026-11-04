@@ -6,24 +6,24 @@
 class Prelint < Formula
   desc "Prelint CLI: authenticate and interact with the Prelint API"
   homepage "https://prelint.com"
-  version "0.1.0"
+  version "0.2.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/prelint/cli/releases/download/v0.1.0/prelint-macos-arm64"
-      sha256 "d9de5708bec22e425d43408e64bbe2e6e2b38d9de0ecb8949457417270d12fee"
+      url "https://github.com/prelint/cli/releases/download/v0.2.0/prelint-macos-arm64"
+      sha256 "1893bd0a28895f1ade4b21ed1d96e1dfabd99884f24eff87634f3dc1d04cd16c"
     end
     on_intel do
-      url "https://github.com/prelint/cli/releases/download/v0.1.0/prelint-macos-x86_64"
-      sha256 "4354c02938ced22bedf021f3c0374e48a845d72df794efc4ead1490c8a0b9c3c"
+      url "https://github.com/prelint/cli/releases/download/v0.2.0/prelint-macos-x86_64"
+      sha256 "8f1468ee0b43555c34e1945254e6618ab3ee715000f20e610add43ee7a8512de"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/prelint/cli/releases/download/v0.1.0/prelint-linux-x86_64-musl"
-      sha256 "df932442f2df5c52ee08aa42f49fa0efe8af204ba2b1d646c2710ac35f09d2b7"
+      url "https://github.com/prelint/cli/releases/download/v0.2.0/prelint-linux-x86_64-musl"
+      sha256 "46bf228b4e01bf423b68250a38ec80a457d738f12a09986b552837630ca0ad00"
     end
   end
 
